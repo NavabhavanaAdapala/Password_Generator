@@ -1,0 +1,39 @@
+# 🔐 Password Generator Using Python
+
+## 📌 Project Overview
+
+This is a simple Password Generator project built using Python.
+
+The program generates strong random passwords using:
+- Uppercase letters
+- Lowercase letters
+- Numbers
+- Special characters
+
+The user can choose the password length, and the program creates a secure random password.
+
+---
+
+# 🚀 Features
+
+✅ Generates random passwords  
+✅ Uses uppercase and lowercase letters  
+✅ Includes digits and symbols  
+✅ User can choose password length  
+✅ Simple and beginner-friendly Python project  
+
+---
+
+# 🛠 Technologies Used
+
+- Python
+- random module
+- string module
+
+---
+
+# 📂 Project Structure
+
+```bash
+password_generator.py
+README.md
